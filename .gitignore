@@ -221,3 +221,32 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ==========================================
+# Wavely Podcasts - Data Engineering
+# ==========================================
+
+# Raw course data
+/data/
+/course_data/
+
+# Generated pipeline outputs
+/capstone_lake/
+/output/
+/outputs/
+/spark-warehouse/
+/metastore_db/
+*.parquet
+*.crc
+
+# Credentials and secrets
+.env.*
+!.env.example
+credentials.json
+secrets.json
+*.pem
+*.key
+
+# Operating system
+.DS_Store
+Thumbs.db
